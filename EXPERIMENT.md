@@ -18,8 +18,8 @@ which payment service provider (PSP) should handle a transaction's first attempt
 
 - **Experiment 1 (Sections 4-9): no.** Across 6 simulated scenarios, 20 seeds each, and ~172,000
   real API calls, every rule-based router beat Jev on authorization rate, significantly in 4 of
-  6 scenarios. That held under 9 deliberate perturbations of the simulated world. Jev did worst
-  exactly where it was expected to shine: thin data and cold start.
+  6 scenarios. That held under 9 deliberate perturbations of the simulated world. Where Jev was
+  expected to shine, thin data and cold start, it lost by more than on stable traffic.
 - **Why (Section 10, a diagnosis made after the results):** the observed data every router
   sees was much noisier than the real differences between PSPs. Per-segment acceptance was off
   from the truth by ~7.6 points on average, from a median of 8 attempts. In that world,
