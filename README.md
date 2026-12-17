@@ -13,6 +13,8 @@ here.**
 
 Live site (Playground and Results): https://jev-orchestrator.serkandogantekin.com
 
+The full story on Medium: [The AI That Lost to the Dumbest Rule (And Why It Wasn't Its Fault)](https://sdogantekin.medium.com/the-ai-that-lost-to-the-dumbest-rule-and-why-it-wasnt-its-fault-375749654418)
+
 ## The short answer: it depends on the data
 
 Two experiments, each with hypotheses committed before its run

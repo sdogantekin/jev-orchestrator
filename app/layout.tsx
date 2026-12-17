@@ -65,6 +65,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             · serkandogantekin.com ·{" "}
             <a href="https://github.com/sdogantekin/jev-orchestrator" className="font-medium text-slate-400 underline-offset-2 hover:text-slate-200 hover:underline">
               Code on GitHub
+            </a>{" "}
+            ·{" "}
+            <a href="https://sdogantekin.medium.com/the-ai-that-lost-to-the-dumbest-rule-and-why-it-wasnt-its-fault-375749654418" className="font-medium text-slate-400 underline-offset-2 hover:text-slate-200 hover:underline">
+              Story on Medium
             </a>
           </p>
         </footer>

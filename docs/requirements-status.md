@@ -86,7 +86,8 @@ a different OpenRouter program. No assumption in the document had to change.
   local draw that cannot fail.
 - **State-hash caching (section 9.7)** hardly ever hits, because the state includes exact amounts
   (assumptions #11).
-- **Medium post (section 11).** Drafted; not yet published.
+- **Medium post (section 11).** Published on 16 December 2026:
+  [The AI That Lost to the Dumbest Rule (And Why It Wasn't Its Fault)](https://sdogantekin.medium.com/the-ai-that-lost-to-the-dumbest-rule-and-why-it-wasnt-its-fault-375749654418).
 
 ## Beyond the original scope
 
